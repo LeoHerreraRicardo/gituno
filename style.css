@@ -5,6 +5,8 @@
     font-family: 'Poppins', sans-serif;
 }
 
-a{
-    background: #f2f2f2; 
+p{
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
 }
